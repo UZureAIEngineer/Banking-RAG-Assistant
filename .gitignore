@@ -1,0 +1,67 @@
+# ============================================================
+# BANKING RAG ASSISTANT
+# Python, AI/ML, RAG and Execution Artifact Exclusions
+# ============================================================
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw and processed data
+data/raw_documents/*
+data/processed_documents/*
+data/embeddings/*
+
+# Local vector databases
+chroma_db/
+chroma_storage/
+faiss_index/
+vector_store/
+
+# Model downloads and checkpoints
+models/
+checkpoints/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.onnx
+
+# Runtime logs and generated outputs
+logs/*
+outputs/*
+reports/generated/*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Preserve folder placeholders
+!.gitkeep

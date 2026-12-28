@@ -1,0 +1,32 @@
+# ============================================================
+# BANKING RAG ASSISTANT
+# Phase 01 - Project Foundation
+# ============================================================
+
+# Core data processing
+pandas
+numpy
+
+# Configuration
+python-dotenv
+PyYAML
+
+# Document processing
+pypdf
+
+# Testing
+pytest
+
+# Notebook environment
+jupyter
+ipykernel
+
+# ============================================================
+# FUTURE PHASES - NOT INSTALLED IN PHASE 01
+# ============================================================
+
+# sentence-transformers
+# chromadb
+# faiss-cpu
+# transformers
+# streamlit

@@ -1,0 +1,16 @@
+project:
+  name: Banking-RAG-Assistant
+  phase: '01'
+  module: '01C'
+  environment: development
+paths:
+  logs: logs
+  reports: reports
+  data_raw: data/raw_documents
+  data_processed: data/processed_documents
+logging:
+  level: INFO
+  file_name: phase01_module01c.log
+validation:
+  allowed_extensions: [.txt, .md, .pdf]
+  max_document_mb: 10
