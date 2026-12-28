@@ -1,5 +1,37 @@
 # Banking-RAG-Assistant
 
+> **Implementation status (28 December 2026): Phase 01 foundation verified; RAG pipeline not yet implemented.**
+>
+> This repository is a self-directed Banking RAG portfolio. The architecture and features described below represent the target design unless explicitly identified as implemented.
+
+## Implementation Progress and Evidence
+
+| Component | Status | Evidence |
+|---|---|---|
+| Repository architecture | Created locally; populated folders tracked where files exist | Phase 01 project structure |
+| Python 3.12.10 environment | Configured locally, excluded from Git | Local interpreter verification |
+| Phase 01 dependencies | Installed; `pip check` passed | Local terminal output |
+| Configuration and validation utilities | Implemented; 4 automated tests passed | `tests/test_environment.py` |
+| Logging and execution timer | Smoke test passed | `src/smoke_check.py`; local log |
+| BRD, FRD, RTM, stakeholder, process, RAID and AI governance | Draft baselines published; BA review pending | `documentation/` |
+| Synthetic knowledge corpus and ingestion | Not implemented | Planned notebook 01 |
+| Chunking, embeddings and vector search | Not implemented | Planned notebooks 02-04 |
+| LLM-grounded answer generation and query UI | Not implemented | Planned notebooks 05-06 |
+| SIT, UAT, production readiness | Not completed | Future work |
+
+**Phase 01 evidence:** See [`reports/Phase01_Module01C_Execution_Evidence.md`](reports/Phase01_Module01C_Execution_Evidence.md). Logs and virtual environments remain local and are excluded from Git.
+
+**Local validation commands (from the repository root, after activating `.venv`):**
+
+```powershell
+python -m pytest tests/test_environment.py -v
+python -m src.smoke_check
+python -m pip check
+```
+
+**Important:** The README's proposed technology stack (FAISS/ChromaDB, embeddings, LLMs, UI) is a roadmap, not evidence of installed or validated components. No real bank/customer data is used in this portfolio foundation.
+
+
 ## Overview
 
 Banking-RAG-Assistant is an AI-powered Retrieval-Augmented Generation (RAG) platform designed to assist banking professionals in accessing, retrieving, and understanding information from banking documentation, regulatory guidelines, risk management frameworks, stress testing methodologies, policy documents, and operational knowledge repositories.
